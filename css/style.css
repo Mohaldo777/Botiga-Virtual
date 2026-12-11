@@ -1,0 +1,74 @@
+body {
+    background-color: rgb(134, 138, 138);
+
+}
+
+.PCC {
+    display: flex;
+    flex-direction: column;
+    max-width: none;
+    gap: 20px;
+    background-color: red;
+}
+
+ul {
+    margin: 0;
+    padding: 15px;
+    background-color: rgb(235, 181, 67);
+    overflow: hidden;
+    list-style-type: none;
+    display: flex;
+    gap: 150px;
+    justify-content: none;
+
+}
+
+ul li {
+    float: center;
+    width: 70px;
+    background-color: none;
+    color: rgb(163, 160, 160)
+}
+
+.contingut-principal {
+    background-color: rgb(216, 214, 214);
+    color: rgb(7, 7, 7);
+    border: 1px solid #001f54;
+    width: 800px;
+    margin: 15px;
+    justify-content: center;
+    max-width: 500px;
+    background-color: rgb(221, 125, 35);
+    display: flex;
+    flex-direction: column;
+    border: 10px;
+    max-width: 500px;
+    margin: 20px;
+    border-radius: 25px;
+    border-style: 10px;
+
+}
+
+ul li a {
+    color: rgb(255, 255, 255);
+    font-weight: bolt;
+    text-decoration: rgb(255, 255, 255);
+    justify-content: right;
+}
+
+.boton1 {
+    background-color: orange;
+    border-radius: 20px;
+    width: 190px;
+    margin: 15px;
+    border: 20px;
+    padding: 5px;
+}
+
+.boton2 {
+    background-color: orange;
+    border-radius: 5px;
+    width: 150px;
+    margin: 15px;
+    border: 15px;
+}
